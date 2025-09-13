@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact List</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body id="phonebook">
+    <main>
+        <div class="main">
+            <h4 class="my-3 text-primary text-center">PhoneBook</h4>
+        </div>
+        <div class="container w-75 mx-auto my- 1 border rounded">
+            <label class="text-primary" >Add Contact:</label>
+            <div class="row py-2">
+                <div class="col-3">
+                    <label for="name" class="mx-3">Name</label>                    
+                </div>
+                <div class="col-6">
+                    <input type="text" class="w-100" name="name" id="name">
+                    <label for="" class="text-danger" id="errorName"></label>
+                </div>
+            </div>
+            <div class="row py-2 pb-3">
+                <div class="col-3">
+                    <label for="phone" class="mx-3">Phone Number</label>
+                </div>
+                <div class="col-6">
+                    <input type="text" class="w-100" name="phone" id="phone">
+                    <label for="" class="text-danger" id="errorphone"></label>
+                </div>
+                <div class="col-3">
+                    <button type="button" id="addnew" class="btn btn-primary">Add</button>
+                   
+                </div>
+            </div>
+        </div>
+        <div class="container my-2 w-75 border">
+            <div class="row my-4">
+                <h5 class="text-primary">Contact List</h5>
+                <div class="col-8">
+                    <input type="text" id="searchcontact" class="w-100" value="" placeholder="Search Contacts">
+                </div>                
+            </div>
+            <div class="container" id="contactlist">
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
